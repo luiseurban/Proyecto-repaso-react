@@ -5,7 +5,9 @@ import IntroScene from './components/introScene/IntroScene';
 function App() {
   return (
     <div className="app">
-      <IntroScene title={"introducción"} />
+      <div className='intro-container'>
+        <IntroScene title={"introducción: Quien Fuí, Quien Soy, Quien Seré"} />
+      </div>
     </div>
   )
 }
