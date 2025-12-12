@@ -1,10 +1,9 @@
 
 
-const IntroScene = () => {
+const IntroScene = ({title}) => {
     return (
         <div>
-            <h1>ChronoQuest</h1>
-            <p>Bienvenido a un Viaje en el Tiempo</p>
+            <h1>{title}</h1>
         </div>
     );
 };
